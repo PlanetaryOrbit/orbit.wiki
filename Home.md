@@ -1,32 +1,23 @@
-# Orbit
+# Welcome to the Orbit Wiki!
 
-**A modern staff management platform for Roblox groups.**
+This wiki contains up-to-date information about Orbit and is generally updated with each new nightly release.
 
-Orbit gives Roblox group owners and staff teams the tools they need to manage members, organize staff, run sessions, enforce policies, and track activity from one place.
+> **Release cycle:** Beta -> Nightly (Recommended) -> Stable
 
-Orbit is open source and maintained by Team Planetary and its contributors.
-
-> Orbit is currently in beta. While we have resolved many of the critical issues inherited from Tovy, bugs may still occur. If you encounter one, please [open an issue](https://github.com/PlanetaryOrbit/orbit/issues) or submit a pull request. **V3 will be the first stable version, when they may come out**
+Stable releases are published every 1–2 months after extensive testing. For most Orbit instances, we recommend running the latest **Nightly** release to get the newest features and fixes. **Major Security patches usually bypass all of this**
 
 ***
 
 ## Get Started
-New to Orbit?
 
-**[Quickstart](https://github.com/PlanetaryOrbit/orbit/wiki/Quickstart)** - Get an Orbit workspace up and running.
+### New to Orbit?
 
-Already know what you're doing?
+**[Quickstart](https://github.com/PlanetaryOrbit/orbit/wiki/Quickstart)** — Get an Orbit workspace up and running.
 
-[Deployment](https://github.com/PlanetaryOrbit/orbit/wiki/Deployment) - Choose Planetary Cloud, or self-hosting.
+### Already know what you're doing?
 
-Want to understand Orbit first?
+**[Deployment](https://github.com/PlanetaryOrbit/orbit/wiki/Deployment)** — Choose between Planetary Cloud and self-hosting.
 
-[Introduction](https://github.com/PlanetaryOrbit/orbit/wiki/Introduction) - Learn what Orbit is and how it works.
+### Want to understand Orbit first?
 
-***
-
-## Need Help?
-[Documentation](https://github.com/PlanetaryOrbit/orbit/wiki/Home)<br>
-[GitHub Issues](https://github.com/PlanetaryOrbit/orbit/issues)<br>
-[GitHub Repository](https://github.com/PlanetaryOrbit/orbit)<br>
-[Contributing](https://github.com/PlanetaryOrbit/orbit/wiki/Contributing)
+**[Introduction](https://github.com/PlanetaryOrbit/orbit/wiki/Introduction)** — Learn what Orbit is and how it works.
