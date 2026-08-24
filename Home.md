@@ -24,7 +24,7 @@ Want to understand Orbit first?
 ***
 
 ## Need Help?
-[Documentation](https://github.com/PlanetaryOrbit/orbit/wiki/Home)
-[GitHub Issues](https://github.com/PlanetaryOrbit/orbit/issues)
-[GitHub Repository](https://github.com/PlanetaryOrbit/orbit)
+[Documentation](https://github.com/PlanetaryOrbit/orbit/wiki/Home)<br>
+[GitHub Issues](https://github.com/PlanetaryOrbit/orbit/issues)<br>
+[GitHub Repository](https://github.com/PlanetaryOrbit/orbit)<br>
 [Contributing](https://github.com/PlanetaryOrbit/orbit/wiki/Contributing)
