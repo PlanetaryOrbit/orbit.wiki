@@ -16,9 +16,11 @@ New to Orbit?
 **[Quickstart](https://github.com/PlanetaryOrbit/orbit/wiki/Quickstart)** - Get an Orbit workspace up and running.
 
 Already know what you're doing?
+
 [Deployment](https://github.com/PlanetaryOrbit/orbit/wiki/Deployment) - Choose Planetary Cloud, or self-hosting.
 
 Want to understand Orbit first?
+
 [Introduction](https://github.com/PlanetaryOrbit/orbit/wiki/Introduction) - Learn what Orbit is and how it works.
 
 ***
