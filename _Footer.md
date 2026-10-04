@@ -1,1 +1,0 @@
-Orbit is owned by Planetary, a product of Sleepy Lab, a division of Sleepy Lab Innovations Inc.
