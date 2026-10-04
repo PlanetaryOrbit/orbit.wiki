@@ -3,5 +3,6 @@
 
 ### API Reference
 
-- [Overview](API-Reference)
-- [Add Department Members](API-Reference-AddDepartmentMembers)
+- [Overview](API-Reference/API-Reference)
+- [Add Department Members](API-Reference/AddDepartmentMembers)
+- [Cancel Resignation](API-Reference/CancelResignation)
