@@ -1,5 +1,3 @@
-## Navigation
-
 - [Home](Home)
 - [FAQs](FAQs)
 
