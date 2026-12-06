@@ -29,5 +29,6 @@ The best deployment method depends on your experience and how much control you n
 | **Database** | Any Prisma-compatible DB |           PostgreSQL |
 | **Node.js**  |                      20+ | Latest supported LTS |
 | **OS**       |                    Linux |                Linux |
+------------------------------------------------------------------
 The minimum requirements are the bare minimum to run Orbit (not recommended for production), while the recommended requirements are the ideal setup for a production instance. We highly recommend using a SSD as Orbit requires a lot of I/O operations and needs quick access to the filesystem.
 > You cannot use MongoDB, as MongoDB's database interface is NoSQL, and Orbit was programmed to be in SQL-like interface (such as PostgresSQL), and therefore is not compatible with MongoDB.
